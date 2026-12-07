@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Alpic is the MCP-native cloud platform for building, deploying, monitoring, and distributing Model Context Protocol (MCP) servers and ChatGPT Apps. Its stack spans the open-source Skybridge TypeScript framework, the `alpic` CLI, Alpic Cloud (one-click deploy, multi-environment support, runtime and build logs, analytics, DCR proxy, Node.js/Python runtimes), Beacon compliance audits, and one-click distribution to the MCP registry. The Alpic REST API (https://api.alpic.ai, v1) programmatically manages teams, projects, environments, environment variables, deployments, analytics, playgrounds, tunnels, distribution, and Beacon audits, with an agentic self-registration path so AI agents can obtain an API key and ship MCP servers autonomously. Founded by the repeat team behind Streamroot; backed by Partech.
+Alpic is the MCP‑native cloud platform for building, deploying, monitoring, and distributing Model Context Protocol (MCP) servers and ChatGPT Apps. It provides a full‑stack solution including the open‑source Skybridge TypeScript framework, the `alpic` CLI, and Alpic Cloud with one‑click deployment, multi‑environment support, runtime and build logs, analytics, DCR proxy, and Node.js/Python runtimes. Beacon compliance audits and one‑click distribution to the MCP registry are also offered. The Alpic REST API (https://api.alpic.ai, v1) programmatically manages teams, projects, environments, environment variables, deployments, analytics, playgrounds, tunnels, distribution, and Beacon audits, with an agentic self‑registration path so AI agents can obtain an API key and ship MCP servers autonomously. Founded by the repeat team behind Streamroot and backed by Partech, Alpic aims to simplify AI‑driven application development and operations across cloud environments.
 
 **Areas:** Company · Artificial Intelligence · MCP · Cloud Platform · Developer Tools · Deployment · ChatGPT Apps · AI Agents · Platform-as-a-Service
 
@@ -72,7 +72,7 @@ Alpic is the MCP-native cloud platform for building, deploying, monitoring, and 
 
 Everything profiled for Alpic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alpic/](https://apis.io/providers/alpic/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (11)
 
 - [Alpic Analytics API](https://apis.io/apis/alpic/alpic-analytics-api/) — The analytics API from Alpic — 1 operation(s) for analytics.
 - [Alpic Beacon API](https://apis.io/apis/alpic/alpic-beacon-api/) — The beacon API from Alpic — 2 operation(s) for beacon.
@@ -82,6 +82,9 @@ Everything profiled for Alpic is published on APIs.io rather than in this reposi
 - [Alpic Projects API](https://apis.io/apis/alpic/alpic-projects-api/) — The projects API from Alpic — 2 operation(s) for projects.
 - [Alpic Teams API](https://apis.io/apis/alpic/alpic-teams-api/) — The teams API from Alpic — 1 operation(s) for teams.
 - [Alpic Tunnels API](https://apis.io/apis/alpic/alpic-tunnels-api/) — The tunnels API from Alpic — 1 operation(s) for tunnels.
+- [Alpic Insights API](https://apis.io/apis/alpic/alpic-insights-api/) — The insights API from Alpic — 6 operation(s) for insights.
+- [Alpic Submissions API](https://apis.io/apis/alpic/alpic-submissions-api/) — The submissions API from Alpic — 3 operation(s) for submissions.
+- [Alpic Telemetry API](https://apis.io/apis/alpic/alpic-telemetry-api/) — The telemetry API from Alpic — 2 operation(s) for telemetry.
 
 ### Published properties
 
@@ -98,6 +101,20 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Alpic Agentic Access](https://apis.io/agentic-access/alpic/alpic-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [ChatgptSubmissionFormDataUpdate](https://apis.io/schemas/alpic/alpic-chatgpt-submission-form-data-update/)
+- [ClaudeSubmissionFormDataUpdate](https://apis.io/schemas/alpic/alpic-claude-submission-form-data-update/)
+- [Submission](https://apis.io/schemas/alpic/alpic-submission/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Alpic Context](https://apis.io/jsonld/alpic/alpic-context/)
 
 #### Collections (8)
 
@@ -118,6 +135,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Alpic Openapi Overlay](https://apis.io/overlays/alpic/alpic-openapi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Alpic API Rules](https://apis.io/rules/alpic/alpic-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -131,6 +154,19 @@ Authentication, trust centre, and vulnerability disclosure.
 The permissions the API asks for.
 
 - [Alpic Scopes](https://apis.io/scopes/alpic/alpic-scopes/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Alpic Plans Pricing](https://apis.io/plans/alpic/alpic-plans-pricing/)
+- [Alpic Price Estimates](https://apis.io/plans/alpic/alpic-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Alpic Finops](https://apis.io/finops/alpic/alpic-finops/)
 
 ## Where to find this API
 
